@@ -23,8 +23,9 @@ As of 24 December 2026:
 - Through GitHub, the checks run on every push and pull request, and the bench can look at
   a world here and show its preflight. Putting a GitHub world live needs your GitHub
   account connected on the bench, and connecting is not switched on yet.
-- Meeting in a world you made is not built yet. Rooms on Wake do not load published worlds.
-  What a live world's address shows today is the world itself, to look around in.
+- A live world's address shows the world itself, to look around in, with a button, Meet
+  here with friends, that opens a room in that world. Plants and floating creatures are not
+  drawn in a room yet. A preflight address has no room.
 
 ## Getting in
 
@@ -147,8 +148,8 @@ Each saved world has a **Publish** button.
 - **Unpublish** takes a world down. The saved world stays as it is.
 
 A published world is not public straight away. Your first world waits for a first look from
-Wake. Once it has been let live, anyone who has its address can look around it, and worlds
-you publish afterwards go live at once.
+Wake. Once it has been let live, anyone who has its address can look around it and meet
+in it, and worlds you publish afterwards go live at once.
 
 ## Through GitHub
 
