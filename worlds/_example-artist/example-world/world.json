@@ -1,0 +1,8 @@
+{
+  "name": "Example world",
+  "artist": "example-artist",
+  "world": null,
+  "ship": null,
+  "avatars": [],
+  "extras": { "plants": [], "creatures": [] }
+}
