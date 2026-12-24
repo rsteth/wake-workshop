@@ -3,19 +3,26 @@
 [Wake](https://wake.fm) is a small place to meet. Up to six people share a room aboard a
 ship, and the ship travels through a world.
 
-The workshop is where an artist makes a world for Wake. It is a page, the bench, at
-[wake.fm/workshop](https://wake.fm/workshop). You drop in your models, see them in place,
-fix what the bench points out, save, and publish.
+The workshop is where an artist makes a world for Wake. There are two ways to do it, and
+you can use either:
 
-This repository describes what a world is made of. Worlds are not added here: they are
-saved and published from the bench.
+- **On the bench**, a page at [wake.fm/workshop](https://wake.fm/workshop). You drop in
+  your models, see them in place, fix what the bench points out, save, and publish.
+- **Through GitHub**, in this repository. You keep your world in a folder here and change
+  it with pull requests. The same checks the bench runs are run on every push, and the
+  bench is where you decide when a version goes live.
+
+This page describes what a world is made of, and then each way.
 
 ## Where things stand
 
 As of 24 December 2026:
 
 - The bench works: dropping files in, the checks, saving and publishing.
-- No world is public yet.
+- A world is public only after it has been let live, as set out under Publishing.
+- Through GitHub, the checks run on every push and pull request, and the bench can look at
+  a world here and show its preflight. Putting a GitHub world live needs your GitHub
+  account connected on the bench, and connecting is not switched on yet.
 - Meeting in a world you made is not built yet. Rooms on Wake do not load published worlds.
   What a live world's address shows today is the world itself, to look around in.
 
@@ -38,7 +45,8 @@ you leave one out, a plain grey stand-in shows in its place.
 | Plants | up to twelve | Stand on the ground in a ring round the ship. |
 | Floating creatures | up to twelve | Hang in the air round the ship. |
 
-You don't build a folder by hand. The bench names the files when it saves, like this:
+On the bench you don't build a folder by hand: the bench names the files when it saves.
+Through GitHub you make the same folder yourself. Either way it looks like this:
 
 ```
 your-world/
@@ -141,3 +149,50 @@ Each saved world has a **Publish** button.
 A published world is not public straight away. Your first world waits for a first look from
 Wake. Once it has been let live, anyone who has its address can look around it, and worlds
 you publish afterwards go live at once.
+
+## Through GitHub
+
+Your worlds live in a folder of your own, `worlds/your-name/`, with one folder inside it
+for each world. `your-name` is the first part of your worlds' addresses on Wake.
+
+### Add a world
+
+1. Fork this repository.
+2. Copy the folder `worlds/_example-artist` and give the copy your own short name, for
+   example `worlds/your-name`. A short name is lowercase letters, digits and hyphens.
+3. In your copy, write your GitHub username in `artist.json`. It says whose folder this
+   is, and from then on only that account can change it.
+4. Rename `example-world` to your world's short name, put your `.glb` files in it under
+   the names shown above, and give the world its name in `world.json`.
+5. Open a pull request. It may change your own folder and nothing else.
+
+### The checks
+
+Every push and every pull request is checked, by the same checks the bench runs. Open the
+check named "Check worlds" on your pull request to read what it found:
+
+- `FIX` marks something that must be fixed before the world can go to the workshop.
+- `note` marks something to weigh, such as a file that is heavy for a phone. Where the
+  bench would offer a fix to tap, the note gives the line to write in `world.json`.
+
+You can run the same checks on your own computer. See [`checks`](checks).
+
+### Looking at it, and going live
+
+A world here is changed here, never on the bench. The bench is where you look at it and
+decide what is live:
+
+- Under **From GitHub** on the bench, type the name of your world's folder and press
+  **Look on GitHub**. With a pull request's number, it shows that pull request's newest
+  push.
+- **Preflight** shows that version to you. Its address stays the same for a world,
+  `wake.fm/workshop/preview/your-name/your-world`, and always shows the newest version on
+  the main branch. Add `?pr=12` for pull request 12. Only people signed in to the workshop
+  can open it.
+- Once your pull request is merged into the main branch, **Put this version live** makes
+  it the version at your world's address. Nothing here changes what is live by itself: a
+  merge waits until you press that button.
+- The five versions that most recently went live are kept, and **Go back** puts an earlier
+  one live again.
+- A first world waits for a first look from Wake, the same as a world from the bench.
+

@@ -1,0 +1,12 @@
+{
+  "name": "wake-world-checks",
+  "private": true,
+  "type": "module",
+  "description": "Checks a world folder the way the Wake workshop bench does.",
+  "scripts": {
+    "check": "node check-world.mjs --root .. --all"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  }
+}
