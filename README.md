@@ -16,13 +16,14 @@ This page describes what a world is made of, and then each way.
 
 ## Where things stand
 
-As of 24 December 2026:
+As of 25 December 2026:
 
 - The bench works: dropping files in, the checks, saving and publishing.
 - A world is public only after it has been let live, as set out under Publishing.
 - Through GitHub, the checks run on every push and pull request, and the bench can look at
   a world here and show its preflight. Putting a GitHub world live needs your GitHub
-  account connected on the bench, and connecting is not switched on yet.
+  account connected on the bench: press **Connect GitHub** there, once. It asks GitHub
+  only who you are.
 - A live world's address shows the world itself, to look around in, with a button, Meet
   here with friends, that opens a room in that world. Plants and floating creatures are not
   drawn in a room yet. A preflight address has no room.
